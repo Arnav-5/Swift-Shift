@@ -1,0 +1,79 @@
+body {
+    text-align: center;
+    background-color: #87ceeb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+#gameArea {
+    position: relative;
+    width: 400px;
+    height: 600px;
+    background-color: #d4f1f9;
+    border: 3px solid #000;
+    margin: 40px auto 0 auto;
+    overflow: hidden;
+}
+#player {
+    position: absolute;
+    bottom: 10px;
+    left: 130px;
+    width: 40px;
+    height: 40px;
+    background-color: red;
+    border-radius: 4px;
+}
+.block {
+    position: absolute;
+    top: 0;
+    width: 50px;
+    height: 50px;
+    background-color: black;
+}
+#gameOver {
+    font-size: 22px;
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+}
+#restart {
+    margin-top: 16px;
+    font-size: 18px;
+    padding: 8px 24px;
+    background: #2d9cdb;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.hidden {
+    display: none;
+}
+.buttons {
+    margin-top: 20px;
+}
+.buttons button {
+    font-size: 24px;
+    padding: 10px 20px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+.score {
+    font-size: 22px;
+    color: #000;
+    font-weight: bold;
+}
+
+/* This block must be the LAST thing in your CSS! */
+@media (prefers-color-scheme: dark) {
+    html, body, #gameArea {
+        background-color: #87ceeb !important;
+        color: #000 !important;
+    }
+    #gameArea {
+        background-color: #d4f1f9 !important;
+        border-color: #000 !important;
+    }
+    #player { background-color: red !important; }
+    .block { background-color: black !important; }
+}

@@ -1,0 +1,10 @@
+body{
+    background-color: rgb(66, 140, 197) !important; 
+    font-size: larger;
+    font-weight: bold;
+}
+
+.play{
+    background-color: black;
+    color: white;
+}
